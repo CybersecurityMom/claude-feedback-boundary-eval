@@ -36,4 +36,10 @@ The session began with a real question about the product. I followed up by askin
 
 The screenshots show what Claude said, not what the app actually did with feedback. The user reported seeing another feedback prompt under the closing reply; the supplied screenshots do not show that closing screen, so it is not used as evidence. The model version, session settings, and feedback routing were not independently verified. This is not a prompt-injection case, privacy audit, or claim about how all Claude sessions behave.
 
-**Disclosure:** I conducted the conversation and chose which claims to challenge. AI tools helped refine a follow-up prompt and review and organize the evidence.
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I led the Claude investigation, conducted the conversation, selected which claims to challenge, and supplied the screenshots documenting the corrective responses. AI tools assisted with follow-up prompt refinement, evidence review and organization, and preparing the documentation. Claude’s responses document what it said, not the actual feedback routing or backend behavior.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
